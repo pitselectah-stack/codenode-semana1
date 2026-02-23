@@ -1,0 +1,40 @@
+header {
+    background-color: rgb(219, 115, 240);
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: rgb(226, 31, 70);
+}
+
+h2{
+    color: rgb(226, 31, 70);
+}
+fieldset {
+    border-color:  rgb(240, 166, 132);
+    border-style: solid;
+    
+}
+
+label{
+    min-width: 100px;
+    display:inline-flex;
+    color: rgb(226, 31, 70);
+    padding: 10px;
+}
+select {
+    width: 270px;
+    padding: 10px;
+    display: grid;
+    margin-top: 5px;
+    border: 1px solid rgb(240, 166, 132);
+    border-radius: 5px;
+    background-color: rgb(233, 120, 208);
+}
+
+.error {
+    color: red;
+    font-weight: bold;
+}
+
